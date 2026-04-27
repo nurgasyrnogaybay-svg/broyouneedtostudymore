@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      padding-left: 100px;
+      padding-right: 100px;
+    }
+    .avva {
+      width: 40px;
+      height: 40px;
+    }
+    .expage {
+      display: none;
+    }
+    .expage.active {
+      display: flex !important;
+    }
+    .men {
+      display: none;
+    }
+    .menu {
+      display: none;
+    }
+    @media screen and (max-width: 750px) {
+      .cont {
+        display: flex !important;
+        flex-direction: column !important;
+        padding: 10px;
+      }
+
+      body {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+      }
+
+      .center,
+      .head,
+      .center > div,
+      .left-side > div {
+        width: 100% !important;
+      }
+      .men {
+        display: none;
+      }
+      .men.active {
+        display: flex !important;
+      }
+      .menu {
+        display: flex;
+        cursor: pointer;
+      }
+      .orimen {
+        display: none !important;
+      }
+    }
+  </style>
+  <body>
+    <div
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-bottom: 1px solid black;
+      "
+      class="header"
+    >
+      <img style="width: 100px; width: 200px" src="logo.png" alt="" />
+      <div style="display: flex; align-items: center; gap: 10px" class="right">
+        <div
+          style="display: flex; align-items: center; gap: 10px"
+          class="orimen"
+        >
+          <p class="explore" style="cursor: pointer">explore ></p>
+          <div
+            style="
+              flex-direction: column;
+              position: absolute;
+              top: 50px;
+              width: 150px;
+              height: 300px;
+              background-color: white;
+              border-radius: 20px;
+              border: 1px solid black;
+              padding: 10px;
+              z-index: 99;
+            "
+            class="expage"
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="kear.png" alt="" />
+              <p>learning paths</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="sce.png" alt="" />
+              <p>challange</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="sol.png" alt="" />
+              <p>solutions</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img
+                style="width: 20px; height: 20px"
+                src="articles.png"
+                alt=""
+              />
+              <p>Articles</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="book.png" alt="" />
+              <p>Guides</p>
+            </div>
+          </div>
+          <p style="cursor: pointer">for companies ></p>
+          <p style="cursor: pointer">unlock</p>
+          <p
+            style="
+              cursor: pointer;
+              background-color: blue;
+              border-radius: 10px;
+              padding: 2px;
+              width: 40px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: white;
+            "
+          >
+            pro
+          </p>
+        </div>
+        <p class="menu" style="cursor: pointer">menu</p>
+        <div
+          style="
+            position: absolute;
+            top: 80px;
+            z-index: 99;
+
+            flex-direction: column;
+            width: 200px;
+            height: auto;
+            padding: 20px;
+          "
+          class="men"
+        >
+          <p class="explore" style="cursor: pointer">explore ></p>
+          <div
+            style="
+              flex-direction: column;
+              position: absolute;
+              top: 50px;
+              width: 150px;
+              height: 300px;
+              background-color: white;
+              border-radius: 20px;
+              border: 1px solid black;
+              padding: 10px;
+              z-index: 99;
+            "
+            class="expage"
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="kear.png" alt="" />
+              <p>learning paths</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="sce.png" alt="" />
+              <p>challange</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="sol.png" alt="" />
+              <p>solutions</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img
+                style="width: 20px; height: 20px"
+                src="articles.png"
+                alt=""
+              />
+              <p>Articles</p>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                border-bottom: 1px solid black;
+              "
+              class=""
+            >
+              <img style="width: 20px; height: 20px" src="book.png" alt="" />
+              <p>Guides</p>
+            </div>
+          </div>
+          <p style="cursor: pointer">for companies ></p>
+          <p style="cursor: pointer">unlock</p>
+          <p
+            style="
+              cursor: pointer;
+              background-color: blue;
+              border-radius: 10px;
+              padding: 2px;
+              width: 40px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              color: white;
+            "
+          >
+            pro
+          </p>
+        </div>
+        <img class="avva" src="kolokol.png" alt="" /><img
+          class="avva"
+          src="bag.png"
+          alt=""
+        /><img
+          style="width: 45px; height: 45px; border-radius: 50%"
+          src="ava.png"
+          alt=""
+        />
+        <p style="cursor: pointer">></p>
+      </div>
+    </div>
+    <div
+      style="
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid black;
+      "
+      class="underheader"
+    >
+      <div
+        style="
+          width: 100px;
+          height: 60px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid black;
+        "
+        class="h-b"
+      >
+        HOME
+      </div>
+      <div style="display: flex; align-items: center; gap: 15px" class="right">
+        <p style="border-bottom: 1px solid red">Feeds</p>
+        <p style="opacity: 55%">Ny learning paths</p>
+        <p style="opacity: 55%">My challange</p>
+        <p style="opacity: 55%">My network</p>
+        <p style="opacity: 55%">My bookmarks</p>
+      </div>
+    </div>
+    <div style="margin-top: 50px; display: flex; gap: 30px" class="cont">
+      <div
+        style="display: flex; flex-direction: column; gap: 20px"
+        class="left-side"
+      >
+        <div
+          style="
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+          "
+          class="box1"
+        >
+          <img
+            style="width: 70px; height: 70px; border-radius: 50%"
+            src="ava.png"
+            alt=""
+          />
+          <h3>nur</h3>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              width: 150px;
+              height: 30px;
+              padding: 10px;
+              border: 1px solid black;
+            "
+            class=""
+          >
+            <img
+              style="width: 20px; height: 20px"
+              class=""
+              src="bag.png"
+              alt=""
+            />
+            <p style="font-size: 10px">unavailable for work</p>
+          </div>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 180px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            padding: 30px;
+            flex-direction: column;
+            gap: 15px;
+          "
+          class="box2"
+        >
+          <h2 style="margin: 0%">Credits</h2>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              width: 100%;
+            "
+            class="wor"
+          >
+            <p style="font-size: 15px; opacity: 60%; margin: 0%">Design</p>
+            <p style="font-size: 15px; margin: 0%">0</p>
+          </div>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              width: 100%;
+            "
+            class="wor"
+          >
+            <p style="font-size: 15px; opacity: 60%; margin: 0%">Premium</p>
+            <p style="font-size: 15px; margin: 0%">0</p>
+          </div>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              width: 100%;
+            "
+            class="wor"
+          >
+            <p style="font-size: 15px; opacity: 60%; margin: 0%">AI report</p>
+            <p style="font-size: 15px; margin: 0%">2</p>
+          </div>
+        </div>
+        <div
+          style="
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+            gap: 10px;
+          "
+          class="box3"
+        >
+          <h2 style="margin: 0%">Followed tags</h2>
+          <p style="font-size: 15px; margin: 0%">
+            Follow tags you're interested in to see tagged solutions in your
+            feed
+          </p>
+          <h2
+            style="
+              width: 100%;
+              height: 30px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 10px;
+              background-color: red;
+              color: white;
+              border-radius: 20px;
+              margin: 0%;
+            "
+          >
+            explore tags
+          </h2>
+        </div>
+      </div>
+      <div
+        style="gap: 20px; display: flex; flex-direction: column"
+        class="center"
+      >
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 700px;
+          "
+          class="head"
+        >
+          <div style="display: flex; gap: 10px" class="">
+            <p style="margin: 0%; color: blue; border-bottom: 1px solid blue">
+              My feed
+            </p>
+            <p style="margin: 0%">Latest feedback</p>
+          </div>
+          <p
+            style="
+              width: 200px;
+              height: 30px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 10px;
+              background-color: red;
+              color: white;
+              border-radius: 20px;
+              margin: 0%;
+            "
+          >
+            SUBMIT A SOLUTION
+          </p>
+        </div>
+        <div
+          style="
+            width: 700px;
+            height: 550px;
+            border: 1px solid black;
+            border-radius: 20px;
+            text-align: center;
+            padding-left: 40px;
+            padding-right: 40px;
+          "
+          class=""
+        >
+          <h2>Your feed is empty at the moment</h2>
+          <span
+            >To populate your feed, submit a solution to a challenge, follow
+            another <br />
+            community member, or follow a tag that interests you. If you're
+            looking for the <br />
+            perfect place to start, we recommend trying out this learning
+            path:</span
+          >
+          <img
+            style="
+              width: 100%;
+              height: 350px;
+              border-radius: 20px;
+              border: 1px solid black;
+              margin-top: 20px;
+            "
+            src="bro.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div
+        style="
+          width: 100%;
+          display: flex;
+          align-items: start;
+          justify-content: center;
+        "
+        class="right-side"
+      >
+        <div
+          style="
+            width: 100%;
+            height: 400px;
+            background-color: rgba(47, 74, 180, 0.493);
+            border-radius: 20px;
+            padding: 20px;
+          "
+          class=""
+        ></div>
+      </div>
+    </div>
+    <script>
+      const expage = document.querySelector(".expage");
+      const explore = document.querySelector(".explore");
+      explore.addEventListener("click", function () {
+        expage.classList.toggle("active");
+      });
+      const men = document.querySelector(".men");
+      const menu = document.querySelector(".menu");
+      menu.addEventListener("click", function () {
+        men.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
